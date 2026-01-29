@@ -23,14 +23,12 @@ muse_create_module(muse_global ALIAS muse::global)
 include(thirdparty/kors_logger/logger.cmake)
 include(thirdparty/kors_profiler/profiler/profiler.cmake)
 include(thirdparty/kors_modularity/modularity/modularity.cmake)
-include(thirdparty/utfcpp/utfcpp.cmake)
 
 add_subdirectory(async)
 
 target_sources(muse_global PRIVATE
     ${KORS_LOGGER_SRC}
     ${KORS_PROFILER_SRC}
-    ${UTFCPP_SRC}
 
     globaltypes.h
     iapplication.h
@@ -255,6 +253,10 @@ find_package(PkgConfig REQUIRED)
 pkg_check_modules(pugixml REQUIRED IMPORTED_TARGET pugixml)
 target_link_libraries(muse_global PRIVATE PkgConfig::pugixml)
 target_include_directories(muse_global PRIVATE ${pugixml_INCLUDE_DIRS})
+
+find_package(utf8cpp REQUIRED CONFIG)
+get_target_property(UTFCPP_INC utf8::cpp INTERFACE_INCLUDE_DIRECTORIES)
+target_include_directories(muse_global PRIVATE ${UTFCPP_INC})
 
 include(GetCompilerInfo)
 set(Z_LIB )

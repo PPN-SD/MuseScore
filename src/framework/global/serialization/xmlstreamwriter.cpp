@@ -23,7 +23,7 @@
 
 #include <vector>
 
-#include <global/thirdparty/utfcpp/utf8.h>
+#include <utf8.h>
 
 #include "global/containers.h"
 #include "textstream.h"

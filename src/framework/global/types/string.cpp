@@ -32,7 +32,7 @@
 #include <sstream>
 #include <utility>
 
-#include "global/thirdparty/utfcpp/utf8.h"
+#include <utf8.h>
 
 #include "bytearray.h"
 
