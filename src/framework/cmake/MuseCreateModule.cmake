@@ -92,13 +92,11 @@ function(muse_create_module target_name)
         ${MUSE_FRAMEWORK_PATH}
         ${MUSE_FRAMEWORK_PATH}/framework
         ${MUSE_FRAMEWORK_PATH}/framework/global
-        ${MUSE_FRAMEWORK_PATH}/framework/testing/thirdparty/googletest/googletest/include
 
         # compat
         ${MUSE_FRAMEWORK_PATH}/src
         ${MUSE_FRAMEWORK_PATH}/src/framework
         ${MUSE_FRAMEWORK_PATH}/src/framework/global
-        ${MUSE_FRAMEWORK_PATH}/src/framework/testing/thirdparty/googletest/googletest/include
         # end compat
     )
 

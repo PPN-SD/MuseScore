@@ -135,7 +135,6 @@ if (MUSE_ENABLE_UNIT_TESTS)
     )
 
     set(INSTALL_GTEST OFF)
-    add_subdirectory(testing/thirdparty/googletest)
 endif()
 
 # Stubs
